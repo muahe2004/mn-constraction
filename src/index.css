@@ -1,4 +1,18 @@
-@import './reset.css';
+@import url('https://fonts.googleapis.com/css2?family=Blinker:wght@400;600;700&display=swap');
+@import 'tailwindcss';
+@import './reset.css' layer(base);
+
+@theme {
+  --color-primary: #ee2e31;
+  --color-secondary: #004f98;
+  --color-text-primary: #0b0b0b;
+  --color-background-primary: #f8f8f8;
+  --color-white: #ffffff;
+  --font-blinker: 'Blinker', sans-serif;
+
+  /* border color, how to use: border-border-primary */
+  --color-border-primary: var(--color-secondary); 
+}
 
 #root {
   min-height: 100svh;
@@ -6,4 +20,5 @@
 
 body {
   margin: 0;
+  font-family: var(--font-blinker);
 }
