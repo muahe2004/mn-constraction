@@ -13,8 +13,8 @@ export default function Footer() {
         <div className="w-full rounded-t-[36px] bg-secondary px-7 pt-12 pb-9 text-white sm:px-12 lg:px-20 lg:pt-16">
           <div className="grid gap-5 text-base leading-relaxed lg:grid-cols-[minmax(0,1.8fr)_minmax(0,0.8fr)_minmax(0,1fr)] lg:gap-10">
             <p className="max-w-md">{t('footer.description')}</p>
-            <a href="tel:+84123456789" className="w-fit transition-colors hover:text-primary focus-visible:text-primary">+84 123 456 789</a>
-            <a href="mailto:example04@gmail.com" className="w-fit break-all transition-colors hover:text-primary focus-visible:text-primary">example04@gmail.com</a>
+            <a href="tel:0989041979" className="w-fit transition-colors hover:text-primary focus-visible:text-primary">0989041979</a>
+            <a href="mailto:lyvantu2014hy@gmail.com" className="w-fit break-all transition-colors hover:text-primary focus-visible:text-primary">lyvantu2014hy@gmail.com</a>
           </div>
 
           <button type="button" onClick={openForm} className="group mt-14 cursor-pointer inline-flex max-w-full items-center gap-7 text-[clamp(2.5rem,6vw,5.5rem)] leading-none font-normal tracking-[-0.04em] sm:mt-20">

@@ -3,8 +3,8 @@ import { useTranslation } from 'react-i18next'
 export default function GetInTouch() {
   const { t } = useTranslation()
   const contacts = [
-    { number: '01', label: t('contact.phone'), value: '+84 123 456 789', href: 'tel:+84123456789' },
-    { number: '02', label: t('contact.email'), value: 'example04@gmail.com', href: 'mailto:example04@gmail.com' },
+    { number: '01', label: t('contact.phone'), value: '0989041979', href: 'tel:0989041979' },
+    { number: '02', label: t('contact.email'), value: 'lyvantu2014hy@gmail.com', href: 'mailto:lyvantu2014hy@gmail.com' },
   ]
 
   return (
