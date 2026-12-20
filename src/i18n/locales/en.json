@@ -41,5 +41,37 @@
       "Keep goods organized",
       "Find and access goods easily"
     ]
+  },
+  "services": {
+    "eyebrow": "Our services",
+    "titleAccent": "Support",
+    "title": "for every stage of storage.",
+    "intro": "From the first layout to day-to-day use, we support each stage of your industrial racking system.",
+    "items": [
+      {
+        "title": "Consulting - design",
+        "description": "Review storage needs and floor plans to propose a suitable racking layout."
+      },
+      {
+        "title": "Delivery - installation",
+        "description": "Deliver and install the system according to the agreed plan."
+      },
+      {
+        "title": "Dismantling - relocation",
+        "description": "Take down, move, and reinstall racking when your warehouse layout changes."
+      },
+      {
+        "title": "Warranty - maintenance",
+        "description": "Inspect, maintain, and address issues that arise during use."
+      },
+      {
+        "title": "After - sales support",
+        "description": "Answer questions and help as your business storage needs change."
+      },
+      {
+        "title": "Upgrades - expansion",
+        "description": "Review existing racks and suggest adjustments or added capacity."
+      }
+    ]
   }
 }

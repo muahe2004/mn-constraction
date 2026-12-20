@@ -41,5 +41,37 @@
       "Sắp xếp gọn gàng, khoa học",
       "Dễ dàng tìm kiếm hàng hoá"
     ]
+  },
+  "services": {
+    "eyebrow": "Dịch vụ của chúng tôi",
+    "titleAccent": "Đồng hành",
+    "title": "cùng kho hàng của bạn.",
+    "intro": "Từ bước lên phương án đến quá trình sử dụng, chúng tôi hỗ trợ từng công đoạn của hệ thống giá kệ.",
+    "items": [
+      {
+        "title": "Tư vấn - thiết kế",
+        "description": "Khảo sát nhu cầu lưu trữ, mặt bằng và đề xuất cách bố trí giá kệ phù hợp."
+      },
+      {
+        "title": "Vận chuyển - lắp đặt",
+        "description": "Đưa hệ thống kệ đến công trình và lắp đặt theo phương án đã thống nhất."
+      },
+      {
+        "title": "Tháo dỡ - di dời",
+        "description": "Hỗ trợ tháo kệ, chuyển vị trí và lắp lại khi kho thay đổi mặt bằng."
+      },
+      {
+        "title": "Bảo hành - bảo trì",
+        "description": "Kiểm tra, bảo dưỡng và xử lý các vấn đề phát sinh trong quá trình sử dụng."
+      },
+      {
+        "title": "Hỗ trợ sau bán hàng",
+        "description": "Giải đáp và hỗ trợ khi nhu cầu lưu trữ của doanh nghiệp thay đổi."
+      },
+      {
+        "title": "Cải tạo - mở rộng",
+        "description": "Đánh giá hệ thống hiện có và đề xuất điều chỉnh hoặc mở rộng sức chứa."
+      }
+    ]
   }
 }
