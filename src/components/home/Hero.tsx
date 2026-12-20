@@ -1,7 +1,9 @@
+import { useOpenContactForm } from '../contactFormState'
 import { useTranslation } from 'react-i18next'
 
 export default function HomeHero() {
     const { t } = useTranslation()
+    const openForm = useOpenContactForm()
     const highlights = t('hero.highlights', { returnObjects: true }) as { title: string; detail: string }[]
 
     return (
@@ -30,12 +32,11 @@ export default function HomeHero() {
                     <p className="mt-7 max-w-[580px] text-lg leading-relaxed text-white/85 sm:text-xl">
                         {t("hero.description")}
                     </p>
-                    <a
-                        className="mt-9 inline-flex min-h-12 items-center justify-center rounded-sm bg-primary px-7 py-3 text-base font-semibold text-white transition-colors hover:bg-[#d92227] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
-                        href="/#contact"
+                    <button type="button" onClick={openForm}
+                        className="mt-9 inline-flex cursor-pointer min-h-12 items-center justify-center rounded-sm bg-primary px-7 py-3 text-base font-semibold text-white transition-colors hover:bg-[#d92227] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
                     >
                         {t("header.cta")}
-                    </a>
+                    </button>
                 </div>
 
                 <div className="grid gap-6 border-t border-white/35 pt-7 sm:grid-cols-3 sm:gap-8">

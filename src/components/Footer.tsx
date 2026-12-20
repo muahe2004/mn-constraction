@@ -1,7 +1,9 @@
 import { useTranslation } from 'react-i18next'
+import { useOpenContactForm } from './contactFormState'
 
 export default function Footer() {
   const { t } = useTranslation()
+  const openForm = useOpenContactForm()
 
   const currentYear = new Date().getFullYear()
 
@@ -15,11 +17,11 @@ export default function Footer() {
             <a href="mailto:example04@gmail.com" className="w-fit break-all transition-colors hover:text-primary focus-visible:text-primary">example04@gmail.com</a>
           </div>
 
-          <a href="mailto:example04@gmail.com" className="group mt-14 inline-flex max-w-full items-center gap-7 text-[clamp(2.5rem,6vw,5.5rem)] leading-none font-normal tracking-[-0.04em] sm:mt-20">
+          <button type="button" onClick={openForm} className="group mt-14 cursor-pointer inline-flex max-w-full items-center gap-7 text-[clamp(2.5rem,6vw,5.5rem)] leading-none font-normal tracking-[-0.04em] sm:mt-20">
             <span className="text-primary transition-colors group-hover:text-white">{t('footer.ctaAccent')}</span>
             <span className="text-white transition-colors group-hover:text-primary">{t('footer.ctaRest')}</span>
             <span aria-hidden="true" className="ml-2 text-[0.75em] transition-transform group-hover:translate-x-2 group-hover:-translate-y-2">↗</span>
-          </a>
+          </button>
 
           <p className="mt-16 text-sm text-white/80 sm:mt-20">© {currentYear} Minh Nguyen Constraction — {t('footer.rights')}</p>
         </div>

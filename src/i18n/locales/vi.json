@@ -85,5 +85,20 @@
     "rights": "Bảo lưu mọi quyền.",
     "ctaAccent": "LIÊN",
     "ctaRest": "HỆ"
+  },
+  "form": {
+    "title": "Liên hệ với chúng tôi",
+    "name": "Họ và tên người liên hệ",
+    "email": "Email",
+    "phone": "Số điện thoại",
+    "message": "Nội dung yêu cầu",
+    "send": "Gửi",
+    "close": "Đóng biểu mẫu",
+    "emailSubject": "Yêu cầu tư vấn giá kệ kho",
+    "invalidEmail": "Email không đúng định dạng.",
+    "invalidPhone": "Số điện thoại không đúng định dạng.",
+    "sending": "Đang gửi...",
+    "success": "Đã gửi yêu cầu thành công.",
+    "sendError": "Không gửi được. Vui lòng thử lại."
   }
 }

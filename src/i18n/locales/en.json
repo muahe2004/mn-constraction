@@ -85,5 +85,20 @@
     "rights": "All rights reserved.",
     "ctaAccent": "GET",
     "ctaRest": "IN TOUCH"
+  },
+  "form": {
+    "title": "Get in touch",
+    "name": "Full name of the contact person",
+    "email": "Email",
+    "phone": "Contact number",
+    "message": "Description of the request",
+    "send": "Send",
+    "close": "Close form",
+    "emailSubject": "Warehouse racking enquiry",
+    "invalidEmail": "Enter a valid email address.",
+    "invalidPhone": "Enter a valid phone number.",
+    "sending": "Sending...",
+    "success": "Your enquiry was sent.",
+    "sendError": "Could not send. Please try again."
   }
 }

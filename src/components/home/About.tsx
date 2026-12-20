@@ -1,3 +1,4 @@
+import { useOpenContactForm } from '../contactFormState'
 import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
@@ -5,6 +6,7 @@ const images = ['/about1.png', '/about2.png', '/about3.png']
 
 export default function About() {
   const { t } = useTranslation()
+  const openForm = useOpenContactForm()
   const [activeImage, setActiveImage] = useState(0)
   const slideCaptions = t('about.slideCaptions', { returnObjects: true }) as string[]
 
@@ -40,12 +42,11 @@ export default function About() {
           <p className="mt-6 max-w-[48ch] text-base leading-[1.75] text-white/80 sm:text-lg">
             {t('about.description')}
           </p>
-          <a
-            href="/#contact"
-            className="mt-8 inline-flex min-h-12 items-center justify-center rounded-full bg-white px-7 py-3 text-base font-semibold text-secondary transition-colors hover:bg-white/90 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+          <button type="button" onClick={openForm}
+            className="mt-8 inline-flex cursor-pointer min-h-12 items-center justify-center rounded-full bg-white px-7 py-3 text-base font-semibold text-secondary transition-colors hover:bg-white/90 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
           >
             {t('about.cta')}
-          </a>
+          </button>
         </div>
       </div>
     </section>

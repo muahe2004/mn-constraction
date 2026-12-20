@@ -1,7 +1,9 @@
+import { useOpenContactForm } from './contactFormState'
 import { useTranslation } from 'react-i18next'
 
 export default function Header() {
     const { t, i18n } = useTranslation()
+    const openForm = useOpenContactForm()
     const changeLanguage = (language: 'vi' | 'en') => {
         void i18n.changeLanguage(language)
     }
@@ -34,12 +36,11 @@ export default function Header() {
                             </button>
                         ))}
                     </div>
-                <a
-                    className="hidden rounded-full border border-border-primary px-6 py-2 text-sm font-medium transition-colors hover:bg-secondary hover:text-white sm:inline-flex"
-                    href="/#contact"
+                <button type="button" onClick={openForm}
+                    className="hidden cursor-pointer rounded-full border border-border-primary px-6 py-2 text-sm font-medium transition-colors hover:bg-secondary hover:text-white sm:inline-flex"
                 >
                     {t("header.cta")}
-                </a>
+                </button>
                 </div>
             </div>
         </header>
