@@ -3,7 +3,7 @@
     "home": "Home",
     "about": "About",
     "services": "Services",
-    "contact": "Contact us",
+    "contact": "Get in touch",
     "cta": "Get in touch",
     "homeAria": "Home",
     "navAria": "Main navigation",
@@ -44,8 +44,8 @@
   },
   "services": {
     "eyebrow": "Our services",
-    "titleAccent": "Support",
-    "title": "for every stage of storage.",
+    "titleAccent": "",
+    "title": "Our services.",
     "intro": "From the first layout to day-to-day use, we support each stage of your industrial racking system.",
     "items": [
       {
@@ -73,5 +73,17 @@
         "description": "Review existing racks and suggest adjustments or added capacity."
       }
     ]
+  },
+  "contact": {
+    "title": "Get in touch",
+    "description": "Tell us about your warehouse racking needs.",
+    "phone": "Phone",
+    "email": "Email"
+  },
+  "footer": {
+    "description": "Industrial racking solutions for your warehouse. Connect with us to discuss your storage needs.",
+    "rights": "All rights reserved.",
+    "ctaAccent": "GET",
+    "ctaRest": "IN TOUCH"
   }
 }

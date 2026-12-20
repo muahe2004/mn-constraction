@@ -44,8 +44,8 @@
   },
   "services": {
     "eyebrow": "Dịch vụ của chúng tôi",
-    "titleAccent": "Đồng hành",
-    "title": "cùng kho hàng của bạn.",
+    "titleAccent": "",
+    "title": "Các dịch vụ của chúng tôi.",
     "intro": "Từ bước lên phương án đến quá trình sử dụng, chúng tôi hỗ trợ từng công đoạn của hệ thống giá kệ.",
     "items": [
       {
@@ -73,5 +73,17 @@
         "description": "Đánh giá hệ thống hiện có và đề xuất điều chỉnh hoặc mở rộng sức chứa."
       }
     ]
+  },
+  "contact": {
+    "title": "Liên hệ",
+    "description": "Trao đổi nhu cầu giá kệ kho của bạn..",
+    "phone": "Điện thoại",
+    "email": "Email"
+  },
+  "footer": {
+    "description": "Giải pháp giá kệ công nghiệp cho không gian kho của bạn. Kết nối với chúng tôi để trao đổi nhu cầu lưu trữ.",
+    "rights": "Bảo lưu mọi quyền.",
+    "ctaAccent": "LIÊN",
+    "ctaRest": "HỆ"
   }
 }

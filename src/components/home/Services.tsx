@@ -10,7 +10,7 @@ export default function Services() {
     <section id="services" aria-labelledby="services-title" className="bg-white px-5 py-20 sm:px-10 lg:px-20 lg:py-28">
       <div className="mx-auto max-w-7xl">
         <h2 id="services-title" className="text-[clamp(2.2rem,4.2vw,4.5rem)] leading-[1.08] font-bold tracking-[-0.035em] text-text-primary lg:whitespace-nowrap">
-          <span className="text-primary">{t('services.titleAccent')}</span> {t('services.title')}
+          <span className="text-primary">{t('services.title')}</span>
         </h2>
 
         <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 lg:gap-5">
