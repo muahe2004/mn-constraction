@@ -7,7 +7,7 @@ export default function Header() {
     }
 
     return (
-        <header className="border-b border-border-primary px-5 py-3 sm:px-10 lg:px-20">
+        <header className="sticky top-0 z-50 border-b border-border-primary bg-white px-5 py-3 sm:px-10 lg:px-20">
             <div className="mx-auto flex max-w-7xl items-center justify-between gap-4">
                 <a className="inline-flex shrink-0 items-center" href="/" aria-label={t("header.homeAria")}>
                     <img className="block h-auto w-[135px]" src="/logo.png" alt="Construction" />
@@ -28,7 +28,7 @@ export default function Header() {
                                 type="button"
                                 onClick={() => changeLanguage(language)}
                                 aria-pressed={i18n.resolvedLanguage === language}
-                                className={`rounded px-2 py-1 transition-colors ${i18n.resolvedLanguage === language ? 'bg-secondary text-white' : 'text-gray-700 hover:text-primary'}`}
+                                className={`cursor-pointer rounded px-2 py-1 transition-colors ${i18n.resolvedLanguage === language ? 'bg-secondary text-white' : 'text-gray-700 hover:text-primary'}`}
                             >
                                 {language.toUpperCase()}
                             </button>

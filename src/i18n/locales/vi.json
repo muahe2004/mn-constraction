@@ -15,9 +15,31 @@
     "titleAccent": "cho mọi không gian.",
     "description": "Tận dụng diện tích kho với hệ thống giá kệ và kệ pallet phù hợp với cách lưu trữ hàng hóa của bạn.",
     "highlights": [
-      { "title": "Kệ kho công nghiệp", "detail": "Sắp xếp hàng hóa gọn gàng" },
-      { "title": "Bố trí linh hoạt", "detail": "Phù hợp với mặt bằng kho" },
-      { "title": "Dễ tiếp cận", "detail": "Thuận tiện tìm và lấy hàng" }
+      {
+        "title": "Kệ kho công nghiệp",
+        "detail": "Sắp xếp hàng hóa gọn gàng"
+      },
+      {
+        "title": "Bố trí linh hoạt",
+        "detail": "Phù hợp với mặt bằng kho"
+      },
+      {
+        "title": "Dễ tiếp cận",
+        "detail": "Thuận tiện tìm và lấy hàng"
+      }
+    ]
+  },
+  "about": {
+    "eyebrow": "Về chúng tôi",
+    "title": "Giải pháp giá kệ",
+    "titleAccent": "cho kho hàng hiệu quả.",
+    "description": "Chúng tôi tập trung vào hệ thống giá kệ công nghiệp giúp doanh nghiệp tận dụng diện tích, sắp xếp hàng hóa rõ ràng và vận hành kho thuận tiện hơn. Mỗi giải pháp bắt đầu từ nhu cầu lưu trữ và mặt bằng thực tế.",
+    "imageAlt": "Hệ thống kệ pallet trong kho hàng công nghiệp",
+    "cta": "Liên hệ tư vấn",
+    "slideCaptions": [
+      "Tối ưu không gian kho",
+      "Sắp xếp gọn gàng, khoa học",
+      "Dễ dàng tìm kiếm hàng hoá"
     ]
   }
 }

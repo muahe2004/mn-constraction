@@ -7,7 +7,7 @@ export default function HomeHero() {
     return (
         <section
             aria-labelledby="hero-title"
-            className="relative isolate flex min-h-[680px] items-center overflow-hidden bg-[#07192c] text-white lg:min-h-[760px]"
+            className="relative isolate flex min-h-svh items-center overflow-hidden bg-[#07192c] text-white"
         >
             <div
                 className="absolute inset-0 -z-20 bg-cover bg-[58%_center] lg:bg-center"
@@ -19,7 +19,7 @@ export default function HomeHero() {
                 aria-hidden="true"
             />
 
-            <div className="mx-auto flex w-full max-w-[1440px] flex-col justify-between gap-16 px-6 py-24 sm:px-10 lg:min-h-[760px] lg:px-20 lg:py-28">
+            <div className="mx-auto flex w-full max-w-[1440px] flex-col justify-between gap-16 px-6 py-24 sm:px-10 min-h-svh lg:px-20 lg:py-28">
                 <div className="max-w-[760px]">
                     <p className="mb-5 text-sm font-semibold tracking-[0.22em] text-[#ff7779] uppercase sm:text-base">
                         {t("hero.eyebrow")}
