@@ -9,7 +9,7 @@ export default function PublicLayout({ children }: PublicLayoutProps) {
   return (
     <>
       <Header />
-      <main>{children}</main>
+      <main className="border-b border-border-primary">{children}</main>
     </>
   )
 }

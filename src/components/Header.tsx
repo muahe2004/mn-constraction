@@ -1,24 +1,46 @@
+import { useTranslation } from 'react-i18next'
+
 export default function Header() {
+    const { t, i18n } = useTranslation()
+    const changeLanguage = (language: 'vi' | 'en') => {
+        void i18n.changeLanguage(language)
+    }
+
     return (
-        <header className="border-b border-border-primary px-6 py-3">
-            <div className="mx-auto flex max-w-7xl items-center justify-between gap-8">
-                <a className="inline-flex shrink-0 items-center" href="/" aria-label="Trang chủ">
+        <header className="border-b border-border-primary px-5 py-3 sm:px-10 lg:px-20">
+            <div className="mx-auto flex max-w-7xl items-center justify-between gap-4">
+                <a className="inline-flex shrink-0 items-center" href="/" aria-label={t("header.homeAria")}>
                     <img className="block h-auto w-[135px]" src="/logo.png" alt="Construction" />
                 </a>
 
-                <nav aria-label="Main navigation" className="hidden items-center gap-8 md:flex">
-                    <a className="text-sm text-gray-700 transition-colors hover:text-primary" href="/">Home</a>
-                    <a className="text-sm text-gray-700 transition-colors hover:text-primary" href="/#about">About</a>
-                    <a className="text-sm text-gray-700 transition-colors hover:text-primary" href="/#services">Service</a>
-                    <a className="text-sm text-gray-700 transition-colors hover:text-primary" href="/#contact">Contact us</a>
+                <nav aria-label={t("header.navAria")} className="hidden items-center gap-8 md:flex">
+                    <a className="text-sm text-gray-700 transition-colors hover:text-primary" href="/">{t("header.home")}</a>
+                    <a className="text-sm text-gray-700 transition-colors hover:text-primary" href="/#about">{t("header.about")}</a>
+                    <a className="text-sm text-gray-700 transition-colors hover:text-primary" href="/#services">{t("header.services")}</a>
+                    <a className="text-sm text-gray-700 transition-colors hover:text-primary" href="/#contact">{t("header.contact")}</a>
                 </nav>
 
+                <div className="flex items-center gap-2 sm:gap-4">
+                    <div role="group" aria-label={t("header.languageAria")} className="flex items-center gap-1 text-sm font-semibold">
+                        {(['vi', 'en'] as const).map((language) => (
+                            <button
+                                key={language}
+                                type="button"
+                                onClick={() => changeLanguage(language)}
+                                aria-pressed={i18n.resolvedLanguage === language}
+                                className={`rounded px-2 py-1 transition-colors ${i18n.resolvedLanguage === language ? 'bg-secondary text-white' : 'text-gray-700 hover:text-primary'}`}
+                            >
+                                {language.toUpperCase()}
+                            </button>
+                        ))}
+                    </div>
                 <a
-                    className="border border-border-primary rounded-full px-6 py-2 text-sm font-medium transition-colors hover:bg-secondary hover:text-white"
+                    className="hidden rounded-full border border-border-primary px-6 py-2 text-sm font-medium transition-colors hover:bg-secondary hover:text-white sm:inline-flex"
                     href="/#contact"
                 >
-                    Get in touch
+                    {t("header.cta")}
                 </a>
+                </div>
             </div>
         </header>
     )

@@ -14,6 +14,48 @@
   --color-border-primary: var(--color-secondary); 
 }
 
+@layer components {
+  .heading-1 {
+    @apply text-[64px] leading-tight font-[500];
+  }
+
+  .heading-2 {
+    @apply text-[32px] leading-tight font-[600];
+  }
+
+  .heading-3 {
+    @apply text-[24px] leading-snug font-[600];
+  }
+
+  .heading-4 {
+    @apply text-[20px] leading-snug font-[500];
+  }
+
+  .heading-5 {
+    @apply text-[18px] leading-snug font-[500];
+  }
+
+  .heading-6 {
+    @apply text-[16px] leading-snug font-[500];
+  }
+
+  .body-large {
+    @apply text-[18px] leading-relaxed font-[400];
+  }
+
+  .body {
+    @apply text-[16px] leading-relaxed font-[400];
+  }
+
+  .body-small {
+    @apply text-[14px] leading-normal font-[400];
+  }
+
+  .caption {
+    @apply text-[12px] leading-normal font-[400];
+  }
+}
+
 #root {
   min-height: 100svh;
 }

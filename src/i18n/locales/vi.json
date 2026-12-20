@@ -1,0 +1,23 @@
+{
+  "header": {
+    "home": "Trang chủ",
+    "about": "Giới thiệu",
+    "services": "Giải pháp",
+    "contact": "Liên hệ",
+    "cta": "Liên hệ tư vấn",
+    "homeAria": "Trang chủ",
+    "navAria": "Điều hướng chính",
+    "languageAria": "Chọn ngôn ngữ"
+  },
+  "hero": {
+    "eyebrow": "Giải pháp lưu trữ kho hàng",
+    "title": "Giá kệ công nghiệp",
+    "titleAccent": "cho mọi không gian.",
+    "description": "Tận dụng diện tích kho với hệ thống giá kệ và kệ pallet phù hợp với cách lưu trữ hàng hóa của bạn.",
+    "highlights": [
+      { "title": "Kệ kho công nghiệp", "detail": "Sắp xếp hàng hóa gọn gàng" },
+      { "title": "Bố trí linh hoạt", "detail": "Phù hợp với mặt bằng kho" },
+      { "title": "Dễ tiếp cận", "detail": "Thuận tiện tìm và lấy hàng" }
+    ]
+  }
+}

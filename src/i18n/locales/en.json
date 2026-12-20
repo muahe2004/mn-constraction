@@ -1,0 +1,23 @@
+{
+  "header": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "contact": "Contact us",
+    "cta": "Get in touch",
+    "homeAria": "Home",
+    "navAria": "Main navigation",
+    "languageAria": "Choose language"
+  },
+  "hero": {
+    "eyebrow": "Warehouse storage solutions",
+    "title": "Industrial racking",
+    "titleAccent": "for every space.",
+    "description": "Make more room for your goods with practical shelving and pallet racking tailored to your warehouse.",
+    "highlights": [
+      { "title": "Industrial racking", "detail": "Built for organized storage" },
+      { "title": "Flexible layouts", "detail": "Designed around your space" },
+      { "title": "Easy access", "detail": "Keep goods within reach" }
+    ]
+  }
+}
